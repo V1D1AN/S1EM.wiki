@@ -1,6 +1,6 @@
 # Prerequisites
 
-Solution works with Linux and docker.
+Solution works with Linux and docker. <br />
 For CentOS 7, you must use kernel 5 ( For Auditbeat )
 
 ## Physical
