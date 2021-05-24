@@ -31,3 +31,15 @@ After, run the command:
 ```
 bash 01_deploy.sh
 ```
+
+On Linux, add this entry in your /etc/hosts file to access to this solution.
+```
+# vi /etc/hosts
+XXX.XXX.XXX.XXX    s1em.cyber.local
+```
+
+On Windows, add this entry in your hosts file to access to this solution.
+```
+# notepad C:\Windows\System32\drivers\etc\hosts
+XXX.XXX.XXX.XXX    s1em.cyber.local
+```
