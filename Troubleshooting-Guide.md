@@ -1,0 +1,39 @@
+# Troubleshooting
+
+## Docker
+
+Docker-compose must be installed on the system
+
+The user must be on the group "docker" or you do that:
+
+```
+sudo groupadd docker
+sudo usermod -aG docker $USER
+```
+
+Run the following command or Logout and login again and run (that doesn't work you may need to reboot your machine first)
+
+```
+newgrp docker
+```
+
+Check if docker can be run without root
+
+```
+docker ps
+```
+
+## Rsyslog (On Linux)
+
+```
+vi /etc/rsyslog.conf
+```
+
+Add the following line:
+
+```
+$FileCreateMode 0644 
+```
+
+Filebeat can read the logs in the "/var/log" with the user rights
+
