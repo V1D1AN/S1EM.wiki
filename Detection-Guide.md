@@ -55,3 +55,11 @@ If you want to use the rule of elasticsearch, go to Kibana Interface.
 ```
 Security >> Detections >> Manage Detection Rules >> Load Elastic prebuilt rules
 ```
+
+# Detection with Suricata:
+
+Todo
+
+# Detection with Indicator of compromise:
+
+Todo
