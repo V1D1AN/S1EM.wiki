@@ -1,6 +1,7 @@
 # Prerequisites
 
-Solution works with CentOS 7 and kernel 5 ( For Auditbeat ), and docker.
+Solution works with Linux and docker.
+For CentOS 7, you must use kernel 5 ( For Auditbeat )
 
 ## Physical
 
@@ -19,6 +20,7 @@ You must have:
 * More than 75 Go DD
 * 8 cpu
 * 1 network for monitoring
+
 # Installation
 
 ```
