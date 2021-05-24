@@ -35,7 +35,7 @@ Note: Cortex v3.1 use ELK connector and the OpenCTI v4 connector
 
 ## Physical
 
-For testing:
+### For testing:
 
 You must have: 
 * 12 Go Ram
@@ -43,13 +43,23 @@ You must have:
 * 8 cpu
 * 1 network for monitoring
 
-For production:
+### For production:
 
 You must have: 
 * 32 Go Ram
 * More than 75 Go DD
 * 8 cpu
 * 1 network for monitoring
+
+# Guides
+- [Installation Guide](installation/install-guide.md)
+- [Configuration Guide](configuration/configuration-guide.md)
+- [Access Guide](Access/access-guide.md)
+- [Detection Guide](detection/detection-guide.md)
+- [Architecture Guide](architecture/architecture-guide.md)
+- [Troubleshooting Guide](trobleshooting/troubleshooting-guide.md)
+
+
 
 # Installation
 
