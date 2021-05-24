@@ -35,6 +35,17 @@ You have the full way of the "Whoami":
 
 ![Whoami analyzed](https://user-images.githubusercontent.com/18678787/119383248-62f80c80-bcc3-11eb-9b87-435a8cb43f66.PNG)
 
+Now, if you want to send the alert to TheHive, you must select the alerts and click on "Take action", select "Mark In progress":
+
+![Alert_mark_in_progress](https://user-images.githubusercontent.com/18678787/119391057-2aa9fb80-bcce-11eb-97a9-5475ab22cc74.PNG)
+
+Your alert arrives in TheHive:
+
+![Alert_send_to_thehive](https://user-images.githubusercontent.com/18678787/119391415-9be9ae80-bcce-11eb-9332-e723f8f64613.PNG)
+
+You can click on "Preview import" for see the alert:
+
+![Alert_thehive](https://user-images.githubusercontent.com/18678787/119391513-b459c900-bcce-11eb-89df-c3bba86a4930.PNG)
 
 
 # Detection with Elastic Rules:
