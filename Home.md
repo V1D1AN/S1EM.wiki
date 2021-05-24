@@ -52,10 +52,10 @@ You must have:
 * 1 network for monitoring
 
 # Guides
-- [Installation Guide](Install-guide)
+- [Installation Guide](Installation-guide)
 - [Upgrade guide](Upgrade-guide)
 - [Configuration Guide](Configuration-guide)
 - [Access Guide](Access-guide)
-- [Detection Guide](Aetection-guide)
+- [Detection Guide](Detection-guide)
 - [Architecture Guide](Architecture-guide)
 - [Troubleshooting Guide](Troubleshooting-guide)
