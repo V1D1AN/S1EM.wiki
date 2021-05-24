@@ -1,39 +1,43 @@
-# Detection
+# The architecture of detection:
 
-For the detection, you can use the detection rules of Elasticsearch from the project "https://github.com/elastic/detection-rules" or, you can use SigmaHQ.
-In this example, we will use SigmaHQ:
+![20210518_s1em_archi--detection](https://user-images.githubusercontent.com/18678787/119367964-c75ea000-bcb2-11eb-8826-0f954b5e46f1.png)
 
-Before, we must install SigmaHQ
+<br />
 
-```
-git clone https://github.com/SigmaHQ/sigma.git
-cd sigma/tools
-python3 setup.py install
-```
 
-Then, you have to convert rules to integrate them in the Kibana interface
+# Detection with Sigma:
 
-One rule:
+In the solution of S1EM, the sigma rules are automatically injected into Kibana.
 
-```
-./sigmac -t es-rule -c config/generic/sysmon.yml -c config/winlogbeat-modules-enabled.yml PATH_TO_THE_RULES.yml > rule.ndjson
-curl -X POST "https://localhost/kibana/api/detection_engine/rules/_import?overwrite=true" -u 'elastic:changeme' -H 'kbn-xsrf: true' -H 'Content-Type: multipart/form-data' --form "file=@/tmp/rule.ndjson"
-```
+<br />
 
-Several rules (Windows example):
+![Rules Sigma](https://user-images.githubusercontent.com/18678787/119377260-33de9c80-bcbd-11eb-9320-29386931af9a.PNG)
 
-```
-./sigmac -t es-rule -c config/generic/sysmon.yml -c config/winlogbeat-modules-enabled.yml -I --backend-config backend.yml -r ../rules/windows -o /tmp/rules-windows.ndjson
-curl -X POST "https://localhost/kibana/api/detection_engine/rules/_import?overwrite=true" -u 'elastic:changeme' -H 'kbn-xsrf: true' -H 'Content-Type: multipart/form-data' --form "file=@/root/rules-windows.ndjson"
-```
+With the git sigma of Frack113, we have informations for the supervisors like the url of rule of sigma, or additional tags
 
-In my backend file, i have one option:
+<br />
 
-```
-keyword_base_fields: '*'
-```
+![Rules Sigma Example](https://user-images.githubusercontent.com/18678787/119379386-b4060180-bcbf-11eb-8d0f-2b63e76fa649.PNG)
 
-Or you transfert the file rule with Winscp ( for example ) and import the rule from the Kibana interface.
+For the example, i do a "Whoami":
+
+![Whoami exemple](https://user-images.githubusercontent.com/18678787/119382446-50310800-bcc2-11eb-8791-5d7661657ab8.PNG)
+
+I have the detection of my Whoami in the interface of Kibana:
+
+![Whoami detection](https://user-images.githubusercontent.com/18678787/119382584-82426a00-bcc2-11eb-8d16-14a33a5b27b8.PNG)
+
+If you click on the analyzed icon of Kibana:
+
+![Whoami detection_analyzed](https://user-images.githubusercontent.com/18678787/119382742-c03f8e00-bcc2-11eb-9517-4c528a1ec9a9.PNG)
+
+You have the full way of the "Whoami":
+
+![Whoami analyzed](https://user-images.githubusercontent.com/18678787/119383248-62f80c80-bcc3-11eb-9b87-435a8cb43f66.PNG)
+
+
+
+# Detection with Elastic Rules:
 
 If you want to use the rule of elasticsearch, go to Kibana Interface.
 
