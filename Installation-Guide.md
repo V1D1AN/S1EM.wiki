@@ -1,5 +1,7 @@
 # Prerequisites
 
+Solution works with CentOS 7 and kernel 5 ( For Auditbeat ), and docker.
+
 ## Physical
 
 ### For testing:
