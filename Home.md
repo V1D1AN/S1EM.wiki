@@ -53,6 +53,7 @@ You must have:
 
 # Guides
 - [Installation Guide](installation/install-guide.md)
+- [Upgrade guide](upgrade/upgrade-guide.md)
 - [Configuration Guide](configuration/configuration-guide.md)
 - [Access Guide](Access/access-guide.md)
 - [Detection Guide](detection/detection-guide.md)
@@ -60,28 +61,12 @@ You must have:
 - [Troubleshooting Guide](trobleshooting/troubleshooting-guide.md)
 
 
-
-# Installation
-
-```
-git clone https://github.com/V1D1AN/S1EM.git
-cd S1EM
-```
-
-Edit the file "env.sample" and change the password for "elastic". <br />
-Change the account and the password of "OpenCTI".
-
-After, run the command:
-```
-bash deploy.sh
-```
-
 # Upgrade
 
 Use the upgrade script for upgrading your S1EM infrastructure
 
 ```
-bash upgrade.sh
+bash 04_upgrade.sh
 ```
 
 if you see Merge conflict messages, resolve the conflicts with your favorite text editor
