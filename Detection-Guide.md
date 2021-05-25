@@ -58,7 +58,13 @@ Security >> Detections >> Manage Detection Rules >> Load Elastic prebuilt rules
 
 # Detection with Suricata:
 
-Todo
+With S1EM, the "suricata-rules.ndjson" in the folder sigma is imported in Elastic SIEM and you can have the detection of suricata:
+
+![Detection Suricata](https://user-images.githubusercontent.com/18678787/119467136-8bc0e600-bd45-11eb-9963-232b32d33133.PNG)
+
+If you click on the "Detection rule", you have the detail of the rule:
+
+![Detection Suricata Details](https://user-images.githubusercontent.com/18678787/119468057-65e81100-bd46-11eb-9b0e-a87084b8df8b.PNG)
 
 # Detection with Indicator of compromise:
 
