@@ -66,6 +66,10 @@ If you click on the "Detection suricata", you have the detail of the rule:
 
 ![Detection Suricata Details](https://user-images.githubusercontent.com/18678787/119468057-65e81100-bd46-11eb-9b0e-a87084b8df8b.PNG)
 
+Now, you have in Elastic SIEM, the alerts of "Suricata":
+
+![Detection Suricata Elastic SIEM](https://user-images.githubusercontent.com/18678787/119469105-5917ed00-bd47-11eb-9f53-1104604633bd.PNG)
+
 # Detection with Indicator of compromise:
 
 Todo
