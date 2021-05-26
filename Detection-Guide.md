@@ -73,3 +73,7 @@ Now, you have in Elastic SIEM, the alerts of "Suricata":
 # Detection with Indicator of compromise:
 
 Todo
+
+# Detection with Yara:
+
+Todo
