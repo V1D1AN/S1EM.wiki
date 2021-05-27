@@ -72,8 +72,9 @@ Now, you have in Elastic SIEM, the alerts of "Suricata":
 
 # Detection with Indicator of compromise:
 
-Todo
+![Detection Ioc](https://user-images.githubusercontent.com/18678787/119892429-69dc8480-bf3a-11eb-953c-d14a45456eca.PNG)
+
 
 # Detection with Yara:
 
-Todo
+![Detection Yara](https://user-images.githubusercontent.com/18678787/119892226-37328c00-bf3a-11eb-93e8-a63ea4979b72.PNG)
