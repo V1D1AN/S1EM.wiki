@@ -22,6 +22,7 @@ Inside the solution:
 * Cortex
 * MISP
 * OpenCTI
+* Arkime
 * Suricata 5
 * Zeek 3
 * FleetDm
