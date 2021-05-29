@@ -29,7 +29,6 @@ cd S1EM
 ```
 
 Edit the file "env.sample" and change the password for "elastic". <br />
-Change the account and the password of "OpenCTI".
 
 After, run the command:
 ```
