@@ -34,4 +34,4 @@ If you want do an analyze with **Yara** , click on **New analysis** and select *
 
 ![Cortex](https://user-images.githubusercontent.com/18678787/120112786-a34e0380-c177-11eb-95c1-9a42e4c3fefd.PNG)
 
-Drag and drop the file and click on **Start**
+Drag and drop the file, select **Yara_2_0** and click on **Start**
