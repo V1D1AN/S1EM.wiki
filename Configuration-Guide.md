@@ -66,6 +66,12 @@ Go to **Analyzers** and verify analyzers actived:
 
 ![Cortex10](https://user-images.githubusercontent.com/18678787/120110366-71d03a80-c16d-11eb-8c63-9d95af4fb5db.PNG)
 
+#### Activation of other analyzers:
+
+You can activate the analyzer VirusTotal, go to the **Url** : https://www.virustotal.com/gui/join-us
+
+You can activate the analyzer OTX, go to the **Url** : https://otx.alienvault.com/
+
 ### FleetDM
 
 Go to the interface FleetDM.<br />
