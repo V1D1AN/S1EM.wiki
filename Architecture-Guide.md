@@ -2,19 +2,31 @@
 
 ## The architecture of access:
  
-![20210518_s1em_archi--supervision-unifiee](https://user-images.githubusercontent.com/18678787/119365490-42728700-bcb0-11eb-897b-5c813ea2a3f5.png)
+![Archi](https://user-images.githubusercontent.com/18678787/120897063-bbfd6400-c624-11eb-8661-eba62f5e06b7.png)
 
 <br />
 
 ## The architecture of logcollector:
 
-![20210518_s1em_archi--logcollector](https://user-images.githubusercontent.com/18678787/119365638-6cc44480-bcb0-11eb-9a27-27dd08ecf401.png)
+### Beats:
+
+![Beats](https://user-images.githubusercontent.com/18678787/120897459-93766980-c626-11eb-9b02-af9ce0e029d1.png)
+
+### Syslog:
+
+![Syslog-ng](https://user-images.githubusercontent.com/18678787/120897327-cec46880-c625-11eb-8f9e-f894bd2584c2.png)
 
 <br />
 
 ## The architecture of network capture:
 
-![20210518_s1em_archi--rzo](https://user-images.githubusercontent.com/18678787/119365719-84033200-bcb0-11eb-8568-6601e2ad5b89.png)
+### Architecture with Suricata with Arkime:
+
+![Suricata](https://user-images.githubusercontent.com/18678787/120897149-0979d100-c625-11eb-9232-297ab99d27b7.png)
+
+### Architecture with Zeek:
+
+![Zeek](https://user-images.githubusercontent.com/18678787/120897397-3a0e3a80-c626-11eb-9c37-46cda58e055f.png)
 
 <br />
 
@@ -26,10 +38,6 @@
 
 ## The architecture of osquery:
 
-![20210518_s1em_archi--osquery](https://user-images.githubusercontent.com/18678787/119368082-e9f0b900-bcb2-11eb-9d65-e2a68cea6c39.png)
+![osquery](https://user-images.githubusercontent.com/18678787/120897517-e9e3a800-c626-11eb-9b18-a2250aa37bca.png)
 
 <br />
-
-## Summary of the project S1EM architecture:
-
-![S1EM](https://user-images.githubusercontent.com/18678787/119194912-14106400-ba84-11eb-94bf-cde43da565b4.png)
