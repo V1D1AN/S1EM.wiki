@@ -7,7 +7,7 @@ Welcome to the S1EM wiki!
 
 This project is a SIEM with SIRP and Threat Intel,all in one.
 
-Solution work with CentOS 7 and kernel 5 ( For Auditbeat ), and docker.
+Solution work with CentOS 7 and kernel 5 ( For Auditbeat ), and docker with docker-compose.
 
 Inside the solution:
 
