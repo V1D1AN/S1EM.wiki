@@ -36,4 +36,19 @@ With S1EM, you have already rules for matching your log with IOC from MISP:
 
 ## OpenCTI
 
-Todo
+After you are logging on OpenCTI, you arrive to homepage:
+
+![OpenCTI](https://user-images.githubusercontent.com/18678787/120900749-d2acb680-c636-11eb-95de-1805b45ef75f.PNG)
+
+Just after the deploy of S1EM, OpenCTI pull informations from MITRE:
+
+![OpenCTI_connector_mitre](https://user-images.githubusercontent.com/18678787/120900805-3fc04c00-c637-11eb-82c1-db3a31b607e5.PNG)
+
+When OpenCTI finish with MITRE, OpenCTI will get informations from your MISP configured, with S1EM, MISP and OpenCTI are interconnected:
+
+![OpenCTI_connector_misp](https://user-images.githubusercontent.com/18678787/120900830-726a4480-c637-11eb-9259-8f0565874b7e.PNG)
+
+After Opencti get all informations, you can use **Cortex** for search observables into OpenCTI.
+
+With S1EM, you have the basic of connector, you can add several connectors.<br />
+For this, you go on https://github.com/OpenCTI-Platform/connectors
