@@ -34,6 +34,10 @@ With S1EM, you have already rules for matching your log with IOC from MISP:
 
 ![Detection Ioc](https://user-images.githubusercontent.com/18678787/119892429-69dc8480-bf3a-11eb-953c-d14a45456eca.PNG)
 
+You can add your own feeds for having others Indicators of compromise.
+
+Alienvault OTX is a good feeds of informations. You have only the basic with S1EM.
+
 ## OpenCTI
 
 After you are logging on OpenCTI, you arrive to homepage:
