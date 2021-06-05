@@ -29,9 +29,3 @@ Select the analyzers that you want and click on **Run selected analyzers**:
 TheHive send to cortex the observables for analyse:
 
 ![TheHive5](https://user-images.githubusercontent.com/18678787/120112715-3b97b880-c177-11eb-9317-f6cb051b6147.PNG)
-
-If you want do an analyze with **Yara** , click on **New analysis** and select **Data type** on **File**:
-
-![Cortex](https://user-images.githubusercontent.com/18678787/120112786-a34e0380-c177-11eb-95c1-9a42e4c3fefd.PNG)
-
-Drag and drop the file, select **Yara_2_0** and click on **Start**
