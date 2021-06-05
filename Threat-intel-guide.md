@@ -12,11 +12,11 @@ Now you need to enable feeds to get information from open sources, go to **Sync 
 
 ![Misp3](https://user-images.githubusercontent.com/18678787/120900056-2c12e680-c633-11eb-887c-d288cb67cd0b.png)
 
-Select all feeds and click on **Enable Selected**
+Select all feeds **(1)** and click on **Enable Selected** **(2)**:
 
 ![Misp4](https://user-images.githubusercontent.com/18678787/120900373-bc9df680-c634-11eb-9652-e6b061fd5a00.png)
 
-Click on **Yes** for **Enable Feed(s)** and click on **Fetch and store all feed data**.
+Click on **Yes** for **Enable Feed(s)** and click on **Fetch and store all feed data** **(3)**.
 
 Go to **Administration** and **Jobs** for verify the synchronization:
 
