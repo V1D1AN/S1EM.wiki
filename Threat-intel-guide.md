@@ -33,3 +33,7 @@ Now, you must have events in MISP:
 With S1EM, you have already rules for matching your log with IOC from MISP:
 
 ![Detection Ioc](https://user-images.githubusercontent.com/18678787/119892429-69dc8480-bf3a-11eb-953c-d14a45456eca.PNG)
+
+## OpenCTI
+
+Todo
