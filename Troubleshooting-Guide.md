@@ -2,6 +2,8 @@
 
 ## Docker
 
+### System
+
 Docker-compose must be installed on the system
 
 The user must be on the group "docker" or you do that:
@@ -23,21 +25,32 @@ Check if docker can be run without root
 docker ps
 ```
 
-## Rsyslog (On Linux)
+### Network
 
+#### Change default network of docker
+
+To change your default network driver:
+
+Edit or create config file for docker daemon:
 ```
-vi /etc/rsyslog.conf
+nano /etc/docker/daemon.json
 ```
 
-Add the following line:
-
+Add lines:
 ```
-$FileCreateMode 0644 
+    {
+      "default-address-pools":
+        [
+          {"base":"10.10.0.0/16","size":24}
+        ]
+    }
+```
+Restart dockerd:
+```
+service docker restart
 ```
 
-Filebeat can read the logs in the "/var/log" with the user rights
-
-## IPV6
+#### IPV6
 
 If you have environment without ipv6 ( ipv6.disable=1 in grub ), you can have errors when you start the solution. <br />
 You must edit the docker-compose.yml and change ports:
@@ -55,3 +68,17 @@ After:
 ports:
   - "0.0.0.0:5044:5044"
 ```
+
+## Rsyslog (On Linux)
+
+```
+vi /etc/rsyslog.conf
+```
+
+Add the following line:
+
+```
+$FileCreateMode 0644 
+```
+
+Filebeat can read the logs in the "/var/log" with the user rights
