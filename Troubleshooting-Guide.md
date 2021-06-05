@@ -37,3 +37,21 @@ $FileCreateMode 0644
 
 Filebeat can read the logs in the "/var/log" with the user rights
 
+## IPV6
+
+If you have environment without ipv6 ( ipv6.disable=1 in grub ), you can have errors when you start the solution. <br />
+You must edit the docker-compose.yml and change ports:
+
+Example: 
+
+Before:
+```
+ports:
+  - "5044:5044"
+```
+
+After:
+```
+ports:
+  - "0.0.0.0:5044:5044"
+```
