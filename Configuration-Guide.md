@@ -38,14 +38,6 @@ Go to **Analyzers** :
 
 ![Cortex3](https://user-images.githubusercontent.com/18678787/120109895-b5c24000-c16b-11eb-8380-ef49889aa82e.PNG)
 
-Enter **Yara** and click on **Enable**:
-
-![Cortex4](https://user-images.githubusercontent.com/18678787/120110042-57e22800-c16c-11eb-8204-fe5520fd2edc.PNG)
-
-Verify the path rules (it's preconfigured), and click on **Save**:
-
-![Cortex5](https://user-images.githubusercontent.com/18678787/120110091-8233e580-c16c-11eb-96c5-a308a02e0092.PNG)
-
 Enter **Misp_2_1** and click on **Enable**:
 
 ![Cortex6](https://user-images.githubusercontent.com/18678787/120110142-aabbdf80-c16c-11eb-8566-34834cab302f.PNG)
