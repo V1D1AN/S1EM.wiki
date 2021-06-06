@@ -13,7 +13,7 @@ In the solution of S1EM, the sigma rules are automatically injected into Kibana.
 
 ![Rules Sigma](https://user-images.githubusercontent.com/18678787/119377260-33de9c80-bcbd-11eb-9320-29386931af9a.PNG)
 
-With the git sigma of Frack113, we have informations for the supervisors like the url of rule of sigma, or additional tags
+With the work of Frack113 for Sigma, we have informations for the supervisors like the url of rule of sigma, or additional tags
 
 <br />
 
