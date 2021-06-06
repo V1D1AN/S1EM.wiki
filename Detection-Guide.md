@@ -81,6 +81,6 @@ With S1EM, the "ioc-rules.ndjson" in the folder elastic is imported into Elastic
 
 # Detection with Yara:
 
-With S1EM, the "yara-rules.ndjson" in the folder elastic is imported into Elastic SIEM and you can have the detection with yara rules from Neo23x0:
+With S1EM, the "yara-rules.ndjson" in the folder elastic is imported into Elastic SIEM and you can have the detection with yara rules from Yara-rules (https://github.com/Yara-Rules/rules):
 
 ![Detection Yara](https://user-images.githubusercontent.com/18678787/119892226-37328c00-bf3a-11eb-93e8-a63ea4979b72.PNG)
