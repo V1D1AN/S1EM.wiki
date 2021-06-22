@@ -1,6 +1,6 @@
 # Prerequisites
 
-Solution works with Linux and docker with docker-compose. <br />
+Solution works with Linux, docker, and docker-compose. <br />
 For CentOS 7, you must use kernel 5 ( For Auditbeat )
 
 ## Physical
