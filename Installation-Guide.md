@@ -8,7 +8,7 @@ For CentOS 7, you must use kernel 5 ( For Auditbeat )
 ### For testing:
 
 You must have: 
-* 12 Go Ram
+* 16 Go Ram
 * 75 Go DD
 * 8 cpu
 * 1 network for monitoring
