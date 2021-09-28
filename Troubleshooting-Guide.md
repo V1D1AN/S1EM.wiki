@@ -10,13 +10,13 @@ If you have this error in log elastisearch:
 max virtual memory areas vm.max_map_count [65530] is too low, increase to at least [262144]
 ```
 
-Edit "/etc/sysctl.conf" and check this line:
+Edit "/etc/sysctl.conf", add this line:
 
 ```
 vm.max_map_count=262144
 ``` 
 
-Add this line if there is not present and do this command:
+Do this command for changing the parameter:
 
 ```
 sysctl -p
