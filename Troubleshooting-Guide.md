@@ -47,6 +47,19 @@ Check if docker can be run without root
 docker ps
 ```
 
+If you have this warning:
+
+```
+WARNING: The HOSTNAME variable is not set. Defaulting to a blank string
+```
+
+You must do:
+
+```
+export HOSTNAME
+docker-compose up -d
+```
+
 ### Network
 
 #### Change default network of docker
