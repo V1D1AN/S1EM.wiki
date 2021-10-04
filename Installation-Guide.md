@@ -1,7 +1,13 @@
 # Prerequisites
 
 Solution works with Linux, docker, and docker-compose. <br />
-For CentOS 7, you must use kernel 5 ( For Auditbeat )
+For auditbeat, you must have Kernel in the version 5.
+
+On Linux, you must have in the "/etc/sysctl.conf" the line:
+
+```
+vm.max_map_count=262144
+```
 
 ## Physical
 
