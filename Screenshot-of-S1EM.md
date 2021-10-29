@@ -6,9 +6,7 @@
 
 ## Dashboard of Kibana:
 
-![Dashboard Suricata](https://user-images.githubusercontent.com/18678787/119471038-34bd1000-bd49-11eb-8a9f-718623d81d53.PNG)
-
-![Dashboard Suricata Alerts](https://user-images.githubusercontent.com/18678787/119471092-41416880-bd49-11eb-9792-56ba7f50c24f.PNG)
+![Suricata](https://user-images.githubusercontent.com/18678787/139392289-79cb683b-5d32-4aa2-bb7f-11236fac8990.PNG)
 
 ![Dashboard Zeek](https://user-images.githubusercontent.com/18678787/119471135-4dc5c100-bd49-11eb-927b-646fa9e49f01.PNG)
 
@@ -24,7 +22,7 @@
 
 ![Metrics s1em](https://user-images.githubusercontent.com/18678787/119471390-882f5e00-bd49-11eb-9fa4-77a069cea8da.PNG)
 
-![Metrics Kibana Elasticsearch](https://user-images.githubusercontent.com/18678787/119471427-91b8c600-bd49-11eb-932e-b82b4311111f.PNG)
+![Monitoring S1EM](https://user-images.githubusercontent.com/18678787/139391553-eb4768d8-d451-4569-abc1-166810b14aec.PNG)
 
 ## Arkime
 
