@@ -4,7 +4,7 @@ The Url of S1EM:
 ```
 https://s1em.cyber.local
 ```
-![Heimdall](https://user-images.githubusercontent.com/18678787/135160137-87949073-0ac1-4473-94a7-d67231504624.PNG)
+![S1EM](https://user-images.githubusercontent.com/18678787/139390831-aacd93b8-1915-4006-b9dd-bdfb01fe3688.PNG)
 
 
 Note: You must add in your host file the name and the @IP of the solution.
