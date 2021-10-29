@@ -15,9 +15,9 @@ Application | user | password
 ------------| ---- | --------
 Traefik | admin | admin
 Kibana | your username | your password
-TheHive | admin@thehive.local | secret
+TheHive | your username | your password
 Cortex | your username | your password
-FleetDm | your username | your password
 Misp | admin@admin.test | admin
 OpenCTI | your username | your password
 Arkime | your username | your password
+Mwdb | admin | password generate automatically
