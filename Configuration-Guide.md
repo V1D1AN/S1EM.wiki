@@ -1,30 +1,8 @@
 # Configuration
 
-## Configuration of MISP, TheHive, Cortex, FleetDM
+## Configuration Cortex
 
-### MISP
-
-Go to the interface MISP <br />
-Enter the login: "admin@admin.test" <br />
-Enter the password: "admin" <br />
-
-Enter a new password for MISP
-
-After go to "Automation" and get the API Key.
-
-### TheHive
-
-Follow the official documentation for create an organization and a API key for TheHive: <br />
-https://github.com/TheHive-Project/TheHiveDocs/blob/master/TheHive4/User/Quick-start.md <br />
-get the API Key.
-
-### Cortex
-
-Follow the official documentation for create an organization and a API key for Cortex: <br />
-https://github.com/TheHive-Project/CortexDocs/blob/master/admin/quick-start.md <br />
-get the API Key.
-
-#### Activation of S1EM's preconfigured analyzers
+### Activation of S1EM's preconfigured analyzers
 
 Go to Cortex **Homepage**:
 
@@ -58,7 +36,7 @@ Go to **Analyzers** and verify analyzers actived:
 
 ![Cortex10](https://user-images.githubusercontent.com/18678787/120110366-71d03a80-c16d-11eb-8c63-9d95af4fb5db.PNG)
 
-#### Activation of other analyzers:
+### Activation of other analyzers:
 
 You can activate the analyzer VirusTotal, go to the **Url** : https://www.virustotal.com/gui/join-us
 
