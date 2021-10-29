@@ -5,13 +5,13 @@ Welcome to the S1EM wiki!
 
 
 
-This project is a SIEM with SIRP and Threat Intel,all in one.
+Today, cyber attacks are more numerous and cause damage in companies. Nevertheless, many software products exist to detect cyber threats. The S1EM solution is based on the principle of bringing together the best products in their field, free of charge, and making them quickly interoperable.
 
-Solution work with CentOS 7 and kernel 5 ( For Auditbeat ), and docker with docker-compose.
+S1EM is a SIEM with SIRP and Threat Intel, a full packet capture, all in one.
 
 Inside the solution:
 
-* Elasticsearch
+* Cluster Elasticsearch
 * Kibana
 * Filebeat
 * Logstash
@@ -22,14 +22,15 @@ Inside the solution:
 * TheHive
 * Cortex
 * MISP
-* OpenCTI
+* OpenCTI 
 * Arkime
-* Suricata 5
-* Zeek 3
-* FleetDm
+* Suricata
+* Zeek
 * StoQ
+* Mwdb
 * Heimdall
 * Traefik
+* Clamav
 
 Note: Cortex v3.1 use ELK connector and the OpenCTI v4 connector
 
