@@ -32,10 +32,6 @@ TheHive send to cortex the observables for analyse:
 
 ![TheHive5](https://user-images.githubusercontent.com/18678787/120112715-3b97b880-c177-11eb-9317-f6cb051b6147.PNG)
 
-## Fleet
-
-Todo
-
 ## CyberChef
 
 Cyberchef is a html page with several tools for help the analyzer like conversion tools:
