@@ -15,7 +15,7 @@ vm.max_map_count=262144
 
 You must have: 
 * 16 Go Ram
-* 75 Go DD
+* 75 Go of HDD
 * 8 cpu
 * 1 network for monitoring
 
@@ -23,7 +23,7 @@ You must have:
 
 You must have: 
 * 32 Go Ram
-* More than 75 Go DD
+* More than 75 Go of HDD in SSD
 * 8 cpu
 * 1 network for monitoring
 
