@@ -11,20 +11,11 @@ vm.max_map_count=262144
 
 ## Physical
 
-### For testing:
-
-You must have: 
-* 16 Go Ram
-* 75 Go of HDD
-* 8 cpu
-* 1 network for monitoring
-
-### For production:
-
 You must have: 
 * 32 Go Ram
 * More than 75 Go of HDD in SSD
 * 8 cpu
+* 1 network for management
 * 1 network for monitoring
 
 # Installation
