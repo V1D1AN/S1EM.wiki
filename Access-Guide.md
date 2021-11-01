@@ -1,6 +1,6 @@
 # Access
 
-The Url of S1EM is the hostname you have choose during the installation:
+The Url of S1EM is the hostname you have choose during the installation: (ex: s1em.cyber.local)
 ```
 https://s1em.cyber.local
 ```
