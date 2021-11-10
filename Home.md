@@ -17,6 +17,7 @@ Inside the solution:
 * Logstash
 * Metricbeat
 * Auditbeat
+* Heartbeat
 * Syslog-ng
 * Elastalert
 * TheHive
