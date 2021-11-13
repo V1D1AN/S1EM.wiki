@@ -30,13 +30,13 @@ After, run the command:
 bash 01_deploy.sh
 ```
 
-On Linux, add this entry in your /etc/hosts file to access to this solution.
+On Linux, add this entry in your /etc/hosts file to access to this solution ( change s1em.cyber.local with the hostname entered during installation  ).
 ```
 # vi /etc/hosts
 XXX.XXX.XXX.XXX    s1em.cyber.local
 ```
 
-On Windows, add this entry in your hosts file to access to this solution.
+On Windows, add this entry in your hosts file to access to this solution ( change s1em.cyber.local with the hostname entered during installation  ).
 ```
 # notepad C:\Windows\System32\drivers\etc\hosts
 XXX.XXX.XXX.XXX    s1em.cyber.local
