@@ -22,6 +22,8 @@
 
 ![Metrics s1em](https://user-images.githubusercontent.com/18678787/119471390-882f5e00-bd49-11eb-9fa4-77a069cea8da.PNG)
 
+![Heartbeat](https://user-images.githubusercontent.com/18678787/141647941-8f3b64c3-ee27-4545-a632-c85a65bbe97a.PNG)
+
 ![Monitoring S1EM](https://user-images.githubusercontent.com/18678787/139391553-eb4768d8-d451-4569-abc1-166810b14aec.PNG)
 
 ## Arkime
