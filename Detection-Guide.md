@@ -25,19 +25,19 @@ For the example, i do a "Whoami":
 
 I have the detection of my Whoami in the interface of Kibana:
 
-![Whoami detection](https://user-images.githubusercontent.com/18678787/119382584-82426a00-bcc2-11eb-8d16-14a33a5b27b8.PNG)
+![detection](https://user-images.githubusercontent.com/18678787/141649787-7057fe46-ba14-4bf4-9d93-48998de184cd.PNG)
 
 If you click on the analyzed icon of Kibana:
 
-![Whoami detection_analyzed](https://user-images.githubusercontent.com/18678787/119382742-c03f8e00-bcc2-11eb-9517-4c528a1ec9a9.PNG)
+![detection2](https://user-images.githubusercontent.com/18678787/141649825-f3eb7d61-8dfe-4dfb-97eb-62255fe436e8.PNG)
 
 You have the full way of the "Whoami":
 
-![Whoami analyzed](https://user-images.githubusercontent.com/18678787/119383248-62f80c80-bcc3-11eb-9b87-435a8cb43f66.PNG)
+![detection3](https://user-images.githubusercontent.com/18678787/141649841-5dcfabe8-263d-4e88-82fd-b7aeddb72994.PNG)
 
-Now, if you want to send the alert to TheHive, you must select the alerts and click on "Take action", select "Mark In progress":
+Now, if you want to send the alert to TheHive, you must select the alerts and click on "Selected alerts", select "Mark as acknowledged":
 
-![Alert_mark_in_progress](https://user-images.githubusercontent.com/18678787/119391057-2aa9fb80-bcce-11eb-97a9-5475ab22cc74.PNG)
+![detection4](https://user-images.githubusercontent.com/18678787/141649854-86c15e77-49fe-4d9f-ba8b-a7230d987a7e.PNG)
 
 Your alert arrives in TheHive:
 
