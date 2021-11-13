@@ -75,7 +75,6 @@ Now, you have in Elastic SIEM, the alerts of "Suricata":
 
 With S1EM, the "ioc-rules.ndjson" in the folder elastic is imported into Elastic SIEM and you can have the detection with the indicator of compromise from Misp:
 
-
 ![Detection Ioc](https://user-images.githubusercontent.com/18678787/119892429-69dc8480-bf3a-11eb-953c-d14a45456eca.PNG)
 
 
@@ -83,4 +82,10 @@ With S1EM, the "ioc-rules.ndjson" in the folder elastic is imported into Elastic
 
 With S1EM, the "yara-rules.ndjson" in the folder elastic is imported into Elastic SIEM and you can have the detection with yara rules from Yara-rules (https://github.com/Yara-Rules/rules):
 
-![Detection Yara](https://user-images.githubusercontent.com/18678787/119892226-37328c00-bf3a-11eb-93e8-a63ea4979b72.PNG)
+![Yara](https://user-images.githubusercontent.com/18678787/141650303-2b4e5672-88c2-4715-8120-7ffbc80cc2a0.PNG)
+
+# Detection with Clamav:
+
+With S1EM, the "clamav-rules.ndjson" in the folder elastic is imported into Elastic SIEM and you can have the detection with clamav rules:
+
+![Clamav](https://user-images.githubusercontent.com/18678787/141650370-77db9341-5678-4a41-ab5f-3b5261dbaa71.PNG)
