@@ -9,7 +9,7 @@ On Linux, you must have in the "/etc/sysctl.conf" the line:
 vm.max_map_count=262144
 ```
 
-## Physical
+# Physical
 
 You must have: 
 * 32 Go Ram
