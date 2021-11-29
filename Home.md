@@ -32,6 +32,7 @@ Inside the solution:
 * Heimdall
 * Traefik
 * Clamav
+* Watchtower
 
 Note: Cortex v3.1 use ELK connector and the OpenCTI v4 connector
 
