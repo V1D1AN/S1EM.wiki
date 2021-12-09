@@ -13,7 +13,7 @@ Accounts:
 
 Application | user | password
 ------------| ---- | --------
-Traefik | admin | admin
+Traefik | your username| your password
 Kibana | your username | your password
 TheHive | your username | your password
 Cortex | your username | your password
