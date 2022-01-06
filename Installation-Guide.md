@@ -20,6 +20,8 @@ You must have:
 
 # Installation
 
+log in to your system as « root »
+
 ```
 git clone https://github.com/V1D1AN/S1EM.git
 cd S1EM
