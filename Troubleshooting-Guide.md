@@ -2,7 +2,7 @@
 
 ## S1EM
 
-If the system is too slow, disabled auditbeat from docker-compose. Auditbeat is very consumer.
+If the system is too slow, disabled auditbeat in docker-compose. Auditbeat is very consumer.
 
 ## System (On Linux)
 
