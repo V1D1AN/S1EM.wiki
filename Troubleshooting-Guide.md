@@ -1,5 +1,9 @@
 # Troubleshooting
 
+## S1EM
+
+If the system is too slow, disabled auditbeat from docker-compose. Auditbeat is very consumer.
+
 ## System (On Linux)
 
 ### Elasticsearch
