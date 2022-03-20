@@ -13,7 +13,7 @@ vm.max_map_count=262144
 
 You must have: 
 * 32 Go Ram
-* More than 75 Go of HDD in SSD
+* More than 100 Go of HDD in SSD ( Very Important for SSD )
 * 8 cpu
 * 1 network for management
 * 1 network for monitoring
