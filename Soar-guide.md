@@ -5,6 +5,12 @@ With n8n, you can automate actions.
 In the workflow I share, I send suspicious emails to a particular box.
 They are automatically retrieved for analysis by Cortex. The email is parsed by EML Parser and the extracted observables are then re-analyzed by Cortex
 
+![image](https://user-images.githubusercontent.com/18678787/163814250-c3a7f60f-0a90-47df-b08f-1af8f5538bb9.png)
+
+![image](https://user-images.githubusercontent.com/18678787/163814416-c32621c1-4a1d-4e6c-b784-9771f1f4f770.png)
+
+
+
 ```
 {
   "name": "Email",
