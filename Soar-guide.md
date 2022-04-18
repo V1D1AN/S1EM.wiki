@@ -9,6 +9,7 @@ They are automatically retrieved for analysis by Cortex. The email is parsed by 
 
 ![image](https://user-images.githubusercontent.com/18678787/163814416-c32621c1-4a1d-4e6c-b784-9771f1f4f770.png)
 
+![image](https://user-images.githubusercontent.com/18678787/163814988-d8a5ab88-70eb-400b-ad67-2997219d284b.png)
 
 
 ```
