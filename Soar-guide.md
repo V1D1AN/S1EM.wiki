@@ -2,6 +2,23 @@ In S1EM, you have the SOAR n8n.
 
 With n8n, you can automate actions.
 
+# Prerequisites
+
+## Cortex
+
+For cortex, you must activate some analyzers:
+* Eml Parser
+* EmailRep ( request free api on https://emailrep.io/ )
+* OTX
+
+
+## TheHive
+
+For sending eml file to TheHive, you must have "play.http.parser.maxMemoryBuffer: 10MB" in the application.conf
+In this example, you can send a eml file less than 10MB
+
+# Analyze Email
+
 In the workflow I share, I send suspicious emails to a particular box.
 They are automatically retrieved for analysis by Cortex. The email is parsed by EML Parser and the extracted observables are then re-analyzed by Cortex
 
