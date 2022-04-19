@@ -28,6 +28,7 @@ They are automatically retrieved for analysis by Cortex. The email is parsed by 
 
 ![image](https://user-images.githubusercontent.com/18678787/163814988-d8a5ab88-70eb-400b-ad67-2997219d284b.png)
 
+## Workflow for n8n
 
 ```
 {
