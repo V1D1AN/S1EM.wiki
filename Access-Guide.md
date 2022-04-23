@@ -20,5 +20,5 @@ Cortex | your username | your password
 Misp | admin@admin.test | admin
 OpenCTI | your username | your password
 Arkime | your username | your password
-Shuffle | your username | your password
+N8n | your username | your password
 Mwdb | admin | password generate automatically
