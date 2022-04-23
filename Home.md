@@ -18,6 +18,7 @@ Inside the solution:
 * Metricbeat
 * Auditbeat
 * Heartbeat
+* N8n
 * Syslog-ng
 * Elastalert
 * TheHive
@@ -29,7 +30,7 @@ Inside the solution:
 * Zeek
 * StoQ
 * Mwdb
-* Heimdall
+* Homer
 * Traefik
 * Clamav
 * Watchtower
