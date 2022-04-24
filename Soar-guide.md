@@ -22,9 +22,9 @@ In this example, you can send a eml file less than 10MB
 In the workflow I share, I send suspicious emails to a particular box.
 They are automatically retrieved for analysis by Cortex. The email is parsed by EML Parser and the extracted observables are then re-analyzed by Cortex
 
-![image](https://user-images.githubusercontent.com/18678787/163814250-c3a7f60f-0a90-47df-b08f-1af8f5538bb9.png)
+![image](https://user-images.githubusercontent.com/18678787/164995821-4b8c6476-5e17-4159-882e-5f63b3b2691b.png)
 
-![image](https://user-images.githubusercontent.com/18678787/163814416-c32621c1-4a1d-4e6c-b784-9771f1f4f770.png)
+![image](https://user-images.githubusercontent.com/18678787/164995955-bec4e0a2-50db-4251-aa1a-251e92868b46.png)
 
 ![image](https://user-images.githubusercontent.com/18678787/163814988-d8a5ab88-70eb-400b-ad67-2997219d284b.png)
 
@@ -231,7 +231,7 @@ They are automatically retrieved for analysis by Cortex. The email is parsed by 
       "typeVersion": 1,
       "position": [
         -20,
-        600
+        640
       ]
     },
     {
@@ -253,7 +253,7 @@ They are automatically retrieved for analysis by Cortex. The email is parsed by 
       "typeVersion": 1,
       "position": [
         420,
-        480
+        420
       ],
       "credentials": {
         "theHiveApi": {
@@ -309,7 +309,7 @@ They are automatically retrieved for analysis by Cortex. The email is parsed by 
       "typeVersion": 1,
       "position": [
         420,
-        760
+        820
       ],
       "credentials": {
         "theHiveApi": {
@@ -358,20 +358,77 @@ They are automatically retrieved for analysis by Cortex. The email is parsed by 
     },
     {
       "parameters": {
-        "resource": "observable",
-        "operation": "executeAnalyzer",
-        "id": "={{$node[\"Update Case Ip\"].json[\"id\"]}}",
-        "dataType": "ip",
-        "analyzers": [
-          "b084bf78d1aea92966b6ef6a4f6193a5::CORTEX"
-        ]
+        "conditions": {
+          "boolean": [
+            {
+              "value1": "={{$node[\"Email Reputation\"].json[\"report\"][\"full\"][\"suspicious\"]}}",
+              "value2": "={{false}}"
+            }
+          ],
+          "string": [
+            {
+              "value1": "={{$node[\"Analyze DOMAIN\"].json[\"report\"][\"full\"][\"results\"][0][\"result\"]}}",
+              "operation": "notContains",
+              "value2": "=[Array: []]"
+            },
+            {
+              "value1": "={{$node[\"Analyze IP\"].json[\"report\"][\"full\"][\"results\"][0][\"result\"]}}",
+              "operation": "notContains",
+              "value2": "=[Array: []]"
+            }
+          ]
+        }
       },
-      "name": "OTX IP",
+      "name": "IF1",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [
+        960,
+        620
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "case",
+        "operation": "update",
+        "id": "={{$node[\"Case\"].json[\"_id\"]}}",
+        "jsonParameters": false,
+        "updateFields": {
+          "resolutionStatus": "FalsePositive",
+          "status": "Resolved"
+        }
+      },
+      "name": "Close case",
       "type": "n8n-nodes-base.theHive",
       "typeVersion": 1,
       "position": [
-        640,
-        760
+        1240,
+        440
+      ],
+      "credentials": {
+        "theHiveApi": {
+          "id": "1",
+          "name": "The Hive account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "case",
+        "operation": "update",
+        "id": "={{$node[\"Case\"].json[\"_id\"]}}",
+        "jsonParameters": false,
+        "updateFields": {
+          "resolutionStatus": "Indeterminate",
+          "status": "Open"
+        }
+      },
+      "name": "Inderterminte case",
+      "type": "n8n-nodes-base.theHive",
+      "typeVersion": 1,
+      "position": [
+        1240,
+        840
       ],
       "credentials": {
         "theHiveApi": {
@@ -387,15 +444,41 @@ They are automatically retrieved for analysis by Cortex. The email is parsed by 
         "id": "={{$node[\"Update Case Domain\"].json[\"id\"]}}",
         "dataType": "domain",
         "analyzers": [
-          "b084bf78d1aea92966b6ef6a4f6193a5::CORTEX"
+          "b084bf78d1aea92966b6ef6a4f6193a5::CORTEX",
+          "69bda1b828b81062489cf810dbf07380::CORTEX"
         ]
       },
-      "name": "OTX DOMAIN",
+      "name": "Analyze DOMAIN",
       "type": "n8n-nodes-base.theHive",
       "typeVersion": 1,
       "position": [
         640,
-        480
+        420
+      ],
+      "credentials": {
+        "theHiveApi": {
+          "id": "1",
+          "name": "The Hive account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "observable",
+        "operation": "executeAnalyzer",
+        "id": "={{$node[\"Update Case Ip\"].json[\"id\"]}}",
+        "dataType": "ip",
+        "analyzers": [
+          "b084bf78d1aea92966b6ef6a4f6193a5::CORTEX",
+          "69bda1b828b81062489cf810dbf07380::CORTEX"
+        ]
+      },
+      "name": "Analyze IP",
+      "type": "n8n-nodes-base.theHive",
+      "typeVersion": 1,
+      "position": [
+        640,
+        820
       ],
       "credentials": {
         "theHiveApi": {
@@ -519,7 +602,7 @@ They are automatically retrieved for analysis by Cortex. The email is parsed by 
       "main": [
         [
           {
-            "node": "OTX IP",
+            "node": "Analyze IP",
             "type": "main",
             "index": 0
           }
@@ -541,7 +624,58 @@ They are automatically retrieved for analysis by Cortex. The email is parsed by 
       "main": [
         [
           {
-            "node": "OTX DOMAIN",
+            "node": "Analyze DOMAIN",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Email Reputation": {
+      "main": [
+        [
+          {
+            "node": "IF1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "IF1": {
+      "main": [
+        [
+          {
+            "node": "Close case",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Inderterminte case",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Analyze DOMAIN": {
+      "main": [
+        [
+          {
+            "node": "IF1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Analyze IP": {
+      "main": [
+        [
+          {
+            "node": "IF1",
             "type": "main",
             "index": 0
           }
@@ -550,7 +684,316 @@ They are automatically retrieved for analysis by Cortex. The email is parsed by 
     }
   },
   "active": true,
-  "settings": {},
+  "settings": {
+    "saveDataErrorExecution": "none",
+    "saveDataSuccessExecution": "none",
+    "saveExecutionProgress": "DEFAULT",
+    "saveManualExecutions": false
+  },
   "id": 4
+}
+```
+
+# Analyzer Misp
+
+![Misp](https://user-images.githubusercontent.com/18678787/164995733-980ac165-a3f0-4c71-a570-4ca3b7eb914f.png)
+
+```
+{
+  "name": "Misp",
+  "nodes": [
+    {
+      "parameters": {},
+      "name": "Start",
+      "type": "n8n-nodes-base.start",
+      "typeVersion": 1,
+      "position": [
+        -1100,
+        -320
+      ],
+      "disabled": true
+    },
+    {
+      "parameters": {
+        "operation": "promote",
+        "id": "={{$node[\"Get alert\"].json[\"_id\"]}}",
+        "additionalFields": {}
+      },
+      "name": "Create Case",
+      "type": "n8n-nodes-base.theHive",
+      "typeVersion": 1,
+      "position": [
+        -340,
+        -140
+      ],
+      "credentials": {
+        "theHiveApi": {
+          "id": "1",
+          "name": "The Hive account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "case",
+        "operation": "get",
+        "id": "={{$node[\"Create Case\"].json[\"_id\"]}}"
+      },
+      "name": "Case",
+      "type": "n8n-nodes-base.theHive",
+      "typeVersion": 1,
+      "position": [
+        -120,
+        -140
+      ],
+      "credentials": {
+        "theHiveApi": {
+          "id": "1",
+          "name": "The Hive account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "observable",
+        "caseId": "={{$node[\"Case\"].json[\"_id\"]}}",
+        "returnAll": true,
+        "options": {}
+      },
+      "name": "Observable",
+      "type": "n8n-nodes-base.theHive",
+      "typeVersion": 1,
+      "position": [
+        100,
+        -140
+      ],
+      "credentials": {
+        "theHiveApi": {
+          "id": "1",
+          "name": "The Hive account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "events": [
+          "alert_create"
+        ]
+      },
+      "name": "TheHive Trigger",
+      "type": "n8n-nodes-base.theHiveTrigger",
+      "typeVersion": 1,
+      "position": [
+        -1100,
+        -120
+      ],
+      "webhookId": "6c781b58-6e54-45a4-9167-6ee7fcb62352"
+    },
+    {
+      "parameters": {
+        "operation": "get",
+        "id": "={{$node[\"TheHive Trigger\"].json[\"body\"][\"object\"][\"_id\"]}}"
+      },
+      "name": "Get alert",
+      "type": "n8n-nodes-base.theHive",
+      "typeVersion": 1,
+      "position": [
+        -540,
+        -140
+      ],
+      "credentials": {
+        "theHiveApi": {
+          "id": "1",
+          "name": "The Hive account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "string": [
+            {
+              "value1": "={{$node[\"Observable\"].json[\"dataType\"]}}",
+              "value2": "ip"
+            },
+            {
+              "value1": "={{$node[\"Observable\"].json[\"dataType\"]}}",
+              "value2": "hash"
+            }
+          ]
+        },
+        "combineOperation": "any"
+      },
+      "name": "IF",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [
+        -760,
+        280
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "observable",
+        "operation": "executeAnalyzer",
+        "id": "={{$node[\"Observable\"].json[\"_id\"]}}",
+        "dataType": "hash",
+        "analyzers": [
+          "0fce46174e1fa2e8c6b8d0e8168eff86::CORTEX"
+        ]
+      },
+      "name": "Analyze hash",
+      "type": "n8n-nodes-base.theHive",
+      "typeVersion": 1,
+      "position": [
+        -360,
+        120
+      ],
+      "credentials": {
+        "theHiveApi": {
+          "id": "1",
+          "name": "The Hive account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "observable",
+        "operation": "executeAnalyzer",
+        "id": "={{$node[\"Observable\"].json[\"_id\"]}}",
+        "dataType": "ip",
+        "analyzers": [
+          "1dc583fae797ac4cae3a9afbd40d0f97::CORTEX"
+        ]
+      },
+      "name": "Analyze Ip",
+      "type": "n8n-nodes-base.theHive",
+      "typeVersion": 1,
+      "position": [
+        -360,
+        360
+      ],
+      "credentials": {
+        "theHiveApi": {
+          "id": "1",
+          "name": "The Hive account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "string": [
+            {
+              "value1": "={{$node[\"TheHive Trigger\"].json[\"body\"][\"object\"][\"type\"]}}",
+              "value2": "misp"
+            }
+          ]
+        }
+      },
+      "name": "IF1",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [
+        -840,
+        -120
+      ]
+    }
+  ],
+  "connections": {
+    "Create Case": {
+      "main": [
+        [
+          {
+            "node": "Case",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Case": {
+      "main": [
+        [
+          {
+            "node": "Observable",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "TheHive Trigger": {
+      "main": [
+        [
+          {
+            "node": "IF1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get alert": {
+      "main": [
+        [
+          {
+            "node": "Create Case",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Observable": {
+      "main": [
+        [
+          {
+            "node": "IF",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "IF": {
+      "main": [
+        [
+          {
+            "node": "Analyze hash",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Analyze Ip",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Analyze Ip": {
+      "main": [
+        []
+      ]
+    },
+    "IF1": {
+      "main": [
+        [
+          {
+            "node": "Get alert",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "timezone": "Europe/Paris",
+    "errorWorkflow": "1"
+  },
+  "id": 1
 }
 ```
