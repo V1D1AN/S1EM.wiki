@@ -696,7 +696,11 @@ They are automatically retrieved for analysis by Cortex. The email is parsed by 
 
 # Analyzer Misp
 
+In the workflow I share, when thehive receive a alert from Misp, the alert is promote to case and the ioc from Misp will search into S1EM.
+
 ![Misp](https://user-images.githubusercontent.com/18678787/164995733-980ac165-a3f0-4c71-a570-4ca3b7eb914f.png)
+
+## Workflow n8n
 
 ```
 {
