@@ -698,7 +698,7 @@ They are automatically retrieved for analysis by Cortex. The email is parsed by 
 
 In the workflow I share, when thehive receive a alert from Misp, the alert is promote to case and the ioc from Misp will search into S1EM.
 
-![Misp](https://user-images.githubusercontent.com/18678787/164995733-980ac165-a3f0-4c71-a570-4ca3b7eb914f.png)
+![image](https://user-images.githubusercontent.com/18678787/165379426-f23fdba2-5693-43b3-9c5b-dd226d74ac5f.png)
 
 ## Workflow n8n
 
@@ -768,9 +768,10 @@ In the workflow I share, when thehive receive a alert from Misp, the alert is pr
       "type": "n8n-nodes-base.theHive",
       "typeVersion": 1,
       "position": [
-        100,
-        -140
+        -1080,
+        280
       ],
+      "alwaysOutputData": true,
       "credentials": {
         "theHiveApi": {
           "id": "1",
@@ -802,7 +803,7 @@ In the workflow I share, when thehive receive a alert from Misp, the alert is pr
       "type": "n8n-nodes-base.theHive",
       "typeVersion": 1,
       "position": [
-        -540,
+        -580,
         -140
       ],
       "credentials": {
@@ -814,33 +815,9 @@ In the workflow I share, when thehive receive a alert from Misp, the alert is pr
     },
     {
       "parameters": {
-        "conditions": {
-          "string": [
-            {
-              "value1": "={{$node[\"Observable\"].json[\"dataType\"]}}",
-              "value2": "ip"
-            },
-            {
-              "value1": "={{$node[\"Observable\"].json[\"dataType\"]}}",
-              "value2": "hash"
-            }
-          ]
-        },
-        "combineOperation": "any"
-      },
-      "name": "IF",
-      "type": "n8n-nodes-base.if",
-      "typeVersion": 1,
-      "position": [
-        -760,
-        280
-      ]
-    },
-    {
-      "parameters": {
         "resource": "observable",
         "operation": "executeAnalyzer",
-        "id": "={{$node[\"Observable\"].json[\"_id\"]}}",
+        "id": "={{$node[\"Get Hash\"].json[\"_id\"]}}",
         "dataType": "hash",
         "analyzers": [
           "0fce46174e1fa2e8c6b8d0e8168eff86::CORTEX"
@@ -864,7 +841,7 @@ In the workflow I share, when thehive receive a alert from Misp, the alert is pr
       "parameters": {
         "resource": "observable",
         "operation": "executeAnalyzer",
-        "id": "={{$node[\"Observable\"].json[\"_id\"]}}",
+        "id": "={{$node[\"Get IP\"].json[\"_id\"]}}",
         "dataType": "ip",
         "analyzers": [
           "1dc583fae797ac4cae3a9afbd40d0f97::CORTEX"
@@ -902,6 +879,112 @@ In the workflow I share, when thehive receive a alert from Misp, the alert is pr
         -840,
         -120
       ]
+    },
+    {
+      "parameters": {
+        "webhookUri": "https://discord.com/api/webhooks/968102639449554995/yKsEveOtLlekvCSGQko6fr7RIB83NonCOJlJ9FKW_iqPSGSHBylCxbvcS1PBY1Jci9iY",
+        "text": "={{$node[\"Create Case\"].json[\"title\"]}}",
+        "options": {}
+      },
+      "name": "Discord",
+      "type": "n8n-nodes-base.discord",
+      "typeVersion": 1,
+      "position": [
+        20,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "amount": 10,
+        "unit": "seconds"
+      },
+      "name": "Wait",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1,
+      "position": [
+        100,
+        -140
+      ],
+      "webhookId": "54dd3167-8d4d-4f1a-9343-c77b059ce7c9"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "string": [
+            {
+              "value1": "={{$node[\"Observable\"].json[\"dataType\"]}}",
+              "value2": "hash"
+            }
+          ]
+        }
+      },
+      "name": "IF Hash",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [
+        -800,
+        140
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "string": [
+            {
+              "value1": "={{$node[\"Observable\"].json[\"dataType\"]}}",
+              "value2": "ip"
+            }
+          ]
+        }
+      },
+      "name": "IF IP",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [
+        -800,
+        380
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "observable",
+        "operation": "get",
+        "id": "={{$node[\"IF IP\"].json[\"_id\"]}}"
+      },
+      "name": "Get IP",
+      "type": "n8n-nodes-base.theHive",
+      "typeVersion": 1,
+      "position": [
+        -580,
+        360
+      ],
+      "credentials": {
+        "theHiveApi": {
+          "id": "1",
+          "name": "The Hive account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "observable",
+        "operation": "get",
+        "id": "={{$node[\"IF Hash\"].json[\"_id\"]}}"
+      },
+      "name": "Get Hash",
+      "type": "n8n-nodes-base.theHive",
+      "typeVersion": 1,
+      "position": [
+        -580,
+        120
+      ],
+      "credentials": {
+        "theHiveApi": {
+          "id": "1",
+          "name": "The Hive account"
+        }
+      }
     }
   ],
   "connections": {
@@ -920,7 +1003,7 @@ In the workflow I share, when thehive receive a alert from Misp, the alert is pr
       "main": [
         [
           {
-            "node": "Observable",
+            "node": "Wait",
             "type": "main",
             "index": 0
           }
@@ -953,32 +1036,16 @@ In the workflow I share, when thehive receive a alert from Misp, the alert is pr
       "main": [
         [
           {
-            "node": "IF",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
-    "IF": {
-      "main": [
-        [
-          {
-            "node": "Analyze hash",
+            "node": "IF Hash",
             "type": "main",
             "index": 0
           },
           {
-            "node": "Analyze Ip",
+            "node": "IF IP",
             "type": "main",
             "index": 0
           }
         ]
-      ]
-    },
-    "Analyze Ip": {
-      "main": [
-        []
       ]
     },
     "IF1": {
@@ -991,12 +1058,90 @@ In the workflow I share, when thehive receive a alert from Misp, the alert is pr
           }
         ]
       ]
+    },
+    "Analyze hash": {
+      "main": [
+        [
+          {
+            "node": "Discord",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Analyze Ip": {
+      "main": [
+        [
+          {
+            "node": "Discord",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait": {
+      "main": [
+        [
+          {
+            "node": "Observable",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "IF Hash": {
+      "main": [
+        [
+          {
+            "node": "Get Hash",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "IF IP": {
+      "main": [
+        [
+          {
+            "node": "Get IP",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get IP": {
+      "main": [
+        [
+          {
+            "node": "Analyze Ip",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get Hash": {
+      "main": [
+        [
+          {
+            "node": "Analyze hash",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     }
   },
   "active": true,
   "settings": {
     "timezone": "Europe/Paris",
-    "errorWorkflow": "1"
+    "errorWorkflow": "1",
+    "executionTimeout": 3600
   },
   "id": 1
 }
