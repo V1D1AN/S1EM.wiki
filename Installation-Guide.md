@@ -33,6 +33,17 @@ After, run the command:
 bash 00_create_instance.sh
 ```
 
+# Clean installation
+
+log in to your system as « root »
+
+```
+cd S1EM
+bash 99_cleanup_all.sh
+```
+
+# Hosts file
+
 On Linux, add this entry in your /etc/hosts file to access to this solution ( change s1em.cyber.local with the hostname entered during installation  ).
 ```
 # vi /etc/hosts
