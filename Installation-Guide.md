@@ -1,6 +1,7 @@
 # Prerequisites
 
-Solution works with Linux, docker, and docker-compose. <br />
+Solution works with Linux <br />
+⚠️ You must have on your system "docker", "docker-compose", and "jq" <br />
 For auditbeat, you must have Kernel in the version 5.
 
 On Linux, you must have in the "/etc/sysctl.conf" the line:
@@ -29,7 +30,7 @@ cd S1EM
 
 After, run the command:
 ```
-bash 01_deploy.sh
+bash 00_create_instance.sh
 ```
 
 On Linux, add this entry in your /etc/hosts file to access to this solution ( change s1em.cyber.local with the hostname entered during installation  ).
