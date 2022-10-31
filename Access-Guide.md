@@ -17,7 +17,7 @@ Application | user | password
 Kibana | your username | your password
 TheHive | your username | your password
 Cortex | your username | your password
-Misp | admin@admin.test | admin
+Misp | your username | your password
 OpenCTI | your username | your password
 Arkime | your username | your password
 N8n | your username | your password
