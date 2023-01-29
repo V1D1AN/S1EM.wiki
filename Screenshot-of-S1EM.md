@@ -70,7 +70,6 @@
 
 ## File Upload
 
-![Upload](https://user-images.githubusercontent.com/18678787/163928521-31301843-1e59-44b0-a767-79468ddbbdec.png)
+![image](https://user-images.githubusercontent.com/18678787/215322057-e8f674f0-d445-400e-bece-4d09862cb740.png)
 
-
-
+![image](https://user-images.githubusercontent.com/18678787/215322077-8bad2a65-613e-44ae-b6d9-157cd337edeb.png)
