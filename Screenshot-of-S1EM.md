@@ -27,6 +27,9 @@
 
 ![Monitoring S1EM](https://user-images.githubusercontent.com/18678787/139391553-eb4768d8-d451-4569-abc1-166810b14aec.PNG)
 
+![Zircolite](https://user-images.githubusercontent.com/18678787/215321991-301f8be7-cc91-4be2-af7e-8486e464db63.png)
+
+
 ## SOAR n8n
 
 ![n8n](https://user-images.githubusercontent.com/18678787/163928147-d07fdad8-cb08-4464-bc2d-cba636f4c4ce.png)
