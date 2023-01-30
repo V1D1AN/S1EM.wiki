@@ -19,6 +19,7 @@ Inside the solution:
 * Auditbeat
 * Heartbeat
 * N8n
+* Zircolite
 * Syslog-ng
 * Elastalert
 * TheHive
