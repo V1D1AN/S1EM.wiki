@@ -2,7 +2,7 @@ In S1EM, you have the SOAR n8n and you can automate actions.
 
 # Automation with S1EM
 
-In the workflow I share and directly into S1EM, when thehive receive a alert from Misp, the alert is promote to case and the ioc from Misp will search into S1EM.
+In the workflow I share and directly into S1EM, when TheHive receive a alert from Misp, the alert is promote to case and the ioc from Misp will search into S1EM.
 
 If Zeek extract a file, the docker file4thehive will send the file to TheHive and Cortex Will analyze the file extracted.
 
