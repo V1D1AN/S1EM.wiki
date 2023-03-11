@@ -20,6 +20,7 @@ Inside the solution:
 * Heartbeat
 * N8n
 * Zircolite
+* Velociraptor
 * Syslog-ng
 * Elastalert
 * TheHive
@@ -29,11 +30,9 @@ Inside the solution:
 * Arkime
 * Suricata
 * Zeek
-* StoQ
 * Mwdb
 * Homer
 * Traefik
-* Clamav
 * Watchtower
 
 # Guides
