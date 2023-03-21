@@ -5,7 +5,7 @@ The Url of S1EM is the hostname you have choose during the installation: (ex: s1
 https://s1em.cyber.local
 ```
 
-![S1EM](https://user-images.githubusercontent.com/18678787/224486287-df1856cd-663a-4167-a6db-7dd63658c800.png)
+![S1EM](https://user-images.githubusercontent.com/18678787/226611039-1b7b7250-bb90-49ae-9f47-c1b9f23a6108.png)
 
 Note: You must add in your host file the name and the @IP of the solution.
 
