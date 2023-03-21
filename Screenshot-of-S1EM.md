@@ -2,8 +2,7 @@
 
 ## Homepage of S1EM:
 
-![S1EM](https://user-images.githubusercontent.com/18678787/224486258-86990346-311a-48bf-98af-3e49605abbb5.png)
-
+![S1EM](https://user-images.githubusercontent.com/18678787/226611253-91a9f2d5-748f-4900-a3e2-0b38f22e7218.png)
 
 ## Dashboard of Kibana:
 
