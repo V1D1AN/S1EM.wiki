@@ -1,7 +1,8 @@
 # Prerequisites
 
 Solution works with Linux <br />
-⚠️ You must have on your system "docker" with "docker compose", and "jq" <br />
+⚠️ You must have on your system "docker" with "docker compose v2", and "jq" <br />
+For Docker Compose v2, you must go on "https://docs.docker.com/compose/" <br />
 For auditbeat, you must have Kernel in the version 5.
 
 On Linux, you must have in the "/etc/sysctl.conf" the line:
